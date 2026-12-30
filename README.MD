@@ -31,3 +31,15 @@
 5. The script will ask for an ip address. If you are on the same network, go to the remote computer and open command prompt. Send `ipconfig` and find the `Ipv4` ip. This is what you give it. If you are not on the same network, make sure you setup the `Remote Side` properly and go to the remote computer and google `What is my ip address`. Copy that ip and give the script that.
 
 6. The script will ask for a password. Give it the same password you used when setting up the remote side. If all goes successfully, then you can now send commands to the remote computer.
+
+## License
+
+Copyright © 2026 Kaden Skinner (NopeProsOnly).
+
+This project is licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0).
+
+You may use, copy, modify, and distribute this project, including for commercial purposes, provided you give appropriate credit to Kaden Skinner (NopeProsOnly), provide a link to the license, and indicate if changes were made.
+
+License: https://creativecommons.org/licenses/by/4.0/
+
+This project is provided "as is", without warranty of any kind.
